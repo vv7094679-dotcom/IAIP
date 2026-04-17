@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <main class="converter-container">
+        <div class="header">
+            <div class="icon-wrapper">
+                <i class="fa-solid fa-temperature-half"></i>
+            </div>
+            <h1>TempConvert</h1>
+            <p>Seamlessly convert temperatures across scales</p>
+        </div>
+
+        <form id="temp-form" autocomplete="off">
+            <div class="input-group">
+                <label for="temp-input">Degrees</label>
+                <div class="input-wrapper">
+                    <input type="number" id="temp-input" placeholder="Enter temperature..." step="any" required>
+                </div>
+            </div>
+
+            <div class="conversion-group">
+                <div class="select-group">
+                    <label for="from-unit">From</label>
+                    <div class="select-wrapper">
+                        <select id="from-unit">
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </div>
+
+                <button type="button" class="swap-btn" id="swap-btn" aria-label="Swap units">
+                    <i class="fa-solid fa-right-left"></i>
+                </button>
+
+                <div class="select-group">
+                    <label for="to-unit">To</label>
+                    <div class="select-wrapper">
+                        <select id="to-unit">
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Convert Now</button>
+        </form>
+
+        <div class="result-area hidden" id="result-area">
+            <div class="result-box">
+                <span class="original" id="original-display"></span>
+                <i class="fa-solid fa-equals"></i>
+                <span class="converted" id="converted-display"></span>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
